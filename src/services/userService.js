@@ -1,7 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/users";
-
+const API_URL = "https://user-management-backend-i8or.onrender.com/api/users";
 export async function fetchUsers() {
   const res = await axios.get(API_URL);
   return res.data;
